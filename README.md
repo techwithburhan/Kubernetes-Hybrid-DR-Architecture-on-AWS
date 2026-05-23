@@ -1,8 +1,8 @@
+<img width="1672" height="941" alt="new-working" src="https://github.com/user-attachments/assets/bbdfdffd-a3f2-4b56-b69a-10f2e8e8604e" />
+
 # 🚀 Hybrid Kubernetes Architecture with Automatic Failover (On-Premises → AWS)
 
 > **High Availability | Disaster Recovery | Automatic Failover | Near-Zero Downtime**
-
-![Architecture](./architecture-diagram.png)
 
 ---
 
